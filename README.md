@@ -1,2 +1,0 @@
-# blackhat
-hacker 
